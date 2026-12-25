@@ -1,0 +1,103 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #563d7c;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Float Section */
+
+article {
+    display: flow-root;
+}
+
+article img {
+    float: left;
+    width: 200px;
+    max-width: 100%;
+    margin-right: 20px;
+    border-radius: 8px;
+}
+
+/* Box Design */
+
+.box {
+    background-color: #7952b3;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Flexbox Section */
+
+.flex-container {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    min-height: 150px;
+    flex-wrap: wrap;
+}
+
+/* Grid Section */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 80px);
+    gap: 10px;
+}
+
+.box1 {
+    grid-area: 1 / 1;
+}
+
+.box2 {
+    grid-area: 2 / 2;
+}
+
+.box3 {
+    grid-area: 3 / 3;
+}
+
+.box4 {
+    grid-area: 4 / 4;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    article img {
+        float: none;
+        display: block;
+        margin: 0 auto 15px;
+    }
+
+    .flex-container {
+        flex-direction: column;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .grid-container .box {
+        grid-area: auto;
+    }
+}
